@@ -5,16 +5,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/coyspu.coop.ar.ico",
     "slug": "sitio-web-coyspu",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "99.83%",
+    "uptimeDay": "84.28%",
+    "uptimeWeek": "97.75%",
+    "uptimeMonth": "99.48%",
+    "uptimeYear": "99.83%",
     "time": 2773,
     "timeDay": 2844,
     "timeWeek": 2368,
-    "timeMonth": 2691,
+    "timeMonth": 2713,
     "timeYear": 2773,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-26": 226
+    }
   }
 ]
