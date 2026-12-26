@@ -4,17 +4,17 @@
     "url": "https://coyspu.coop.ar/",
     "icon": "https://icons.duckduckgo.com/ip3/coyspu.coop.ar.ico",
     "slug": "sitio-web-coyspu",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 2772,
-    "timeDay": 2728,
-    "timeWeek": 2318,
-    "timeMonth": 2686,
-    "timeYear": 2772,
+    "time": 2773,
+    "timeDay": 2844,
+    "timeWeek": 2368,
+    "timeMonth": 2691,
+    "timeYear": 2773,
     "dailyMinutesDown": {}
   }
 ]
